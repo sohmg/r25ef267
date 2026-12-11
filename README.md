@@ -25,3 +25,6 @@ Cybersecurity
 
 Artificial Intelligence
 
+Career Goals
+
+To develop strong technical skills, work on real-world projects, and build innovative software solutions while continuously learning new technologies.
