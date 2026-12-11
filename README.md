@@ -13,3 +13,15 @@ Java
 HTML, CSS and JavaScript
 
 SQL
+
+
+Interests
+
+Software Development
+
+Cloud Computing
+
+Cybersecurity
+
+Artificial Intelligence
+
